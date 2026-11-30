@@ -13,8 +13,8 @@
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ## Проекты
-- [pc-diagnose](https://github.com/RynxFlare/pc-diagnose) — диагностика ПК на Python
 - [remote-admin-tool](https://github.com/RynxFlare/notes) — бот для удаленного доступа к ПК
+- [pc-diagnose](https://github.com/RynxFlare/pc-diagnose) — диагностика ПК на Python
 
 ## Контакты
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/script_source)
